@@ -38,6 +38,7 @@
     "src/**/*.js",
     "src/**/*.jsx",
     "../../apps/web/.next/types/**/*.ts",
+    "../../libs/shared/types/**/*.d.ts",
     "../../dist/apps/web/.next/types/**/*.ts",
     "index.d.ts",
     "next-env.d.ts"

@@ -1,5 +1,6 @@
 {
   "name": "web",
+  "type": "module",
   "version": "0.0.1",
   "private": true,
   "nx": {
@@ -8,6 +9,7 @@
   "dependencies": {
     "next": "~16.4.1",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "sass": "^1.108.2"
   }
 }

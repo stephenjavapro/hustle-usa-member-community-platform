@@ -1,0 +1,33 @@
+export default function LoginPage() {
+  return (
+    <main>
+      <h1>Login</h1>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+      <p>Login</p>
+    </main>
+  );
+}

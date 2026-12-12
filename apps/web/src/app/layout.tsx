@@ -1,4 +1,6 @@
-import './global.css';
+import './global.scss';
+import { highSchoolUSA, montserrat } from '@/lib/fonts';
+import { ColorModeProvider } from '@/providers/ColorModeProvider';
 
 export const metadata = {
   title: 'Welcome to web',
@@ -11,8 +13,34 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html
+      lang="en"
+      className={`${highSchoolUSA.variable} ${montserrat.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                var storedColorMode = localStorage.getItem('colorMode');
+                var resolvedColorMode;
+                if (storedColorMode === 'dark' || storedColorMode === 'light') {
+                  resolvedColorMode = storedColorMode;
+                } else {
+                  resolvedColorMode = window.matchMedia('(prefers-color-scheme: dark)').matches
+                    ? 'dark'
+                    : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', resolvedColorMode);
+              })();
+            `,
+          }}
+        />
+      </head>
+      <body>
+        <ColorModeProvider>{children}</ColorModeProvider>
+      </body>
     </html>
   );
 }

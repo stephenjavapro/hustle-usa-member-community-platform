@@ -1,0 +1,30 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topBar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  // placeholder styles until TopBar component exists
+  height: tokens.$spacing-xxl;
+  background-color: tokens.$color-surface-primary;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.bottomTabBar {
+  position: sticky;
+  bottom: 0;
+  z-index: 100;
+  width: 100%;
+  // placeholder styles until BottomTabBar component exists
+  height: tokens.$spacing-xxl;
+  background-color: tokens.$color-surface-primary;
+}

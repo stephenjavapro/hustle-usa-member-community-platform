@@ -1,0 +1,22 @@
+.header {
+    height: tokens.$size-header;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: tokens.$space-3 tokens.$space-4;
+    background-color: tokens.$color-white;
+    border-bottom: tokens.$stroke-width-md solid tokens.$border-0;
+    z-index: tokens.$z-sticky;
+}
+
+.scrolled {
+    box-shadow: tokens.$shadow-sm;
+}
+
+.logo {
+  height: 100%;
+}
+

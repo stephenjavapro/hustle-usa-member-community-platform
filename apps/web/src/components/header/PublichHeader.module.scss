@@ -1,0 +1,28 @@
+.header {
+  height: tokens.$size-header;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: tokens.$space-3 tokens.$space-4;
+  color: var(--text-primary);
+  background-color: var(--surface-raised);
+  border-bottom: tokens.$stroke-width-md solid var(--border-2);
+  z-index: tokens.$z-sticky;
+}
+
+.scrolled {
+  box-shadow: tokens.$shadow-sm;
+}
+
+.logo {
+  height: 100%;
+}
+
+.appName {
+  font-family: tokens.$font-heading;
+  font-size: tokens.$text-lg;
+  font-weight: tokens.$font-weight-semibold;
+}

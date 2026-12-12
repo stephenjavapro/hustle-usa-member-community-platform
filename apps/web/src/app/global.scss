@@ -1,0 +1,30 @@
+@use 'design-tokens/scss/theme';
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%; // 1rem = 10px
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+
+  @media (max-width: 768px) {
+    font-size: 56.25%; // 1rem = 9px
+  }
+
+  @media (max-width: 480px) {
+    font-size: 50%; // 1rem = 8px
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-size: 1.6rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
