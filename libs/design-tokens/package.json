@@ -6,6 +6,10 @@
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "tokens": "tsx scripts/generate-scss.ts"
+  },
   "exports": {
     "./package.json": "./package.json",
     ".": {
@@ -16,5 +20,10 @@
   },
   "dependencies": {
     "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "^4.x.x",
+    "typescript": "^6.0.3"
   }
 }

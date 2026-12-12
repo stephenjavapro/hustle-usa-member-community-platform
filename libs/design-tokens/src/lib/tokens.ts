@@ -37,6 +37,7 @@ export const rawTokens = tokens;
 export const brand = tokens.brand;
 export const primitives = tokens.primitives;
 export const semantic = tokens.semantic;
+export const components = tokens.components;
 
 // Resolves token references like {primitives.color-white} to their raw value
 export function resolveToken(ref: string): string {
